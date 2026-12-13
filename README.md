@@ -2,7 +2,7 @@
 
 ![make.fun](https://make.fun/badge/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8.svg)
 ![rank](https://make.fun/badge/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/Richat1801/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8-entry/rank.svg)
-![reward](https://make.fun/badge/reward.svg)
+![reward](https://make.fun/badge/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/Richat1801/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8-entry/reward.svg)
 
 Entry for the make.fun bounty [u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8](https://make.fun/bounty/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8).
 
