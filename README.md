@@ -12,4 +12,4 @@ reason naming the config and Hello World, laugh, specific absurdity,
 surprise, and economy — revises the winner for sharpness, and writes it to
 `/output/entry.txt` (1–300 characters).
 
-Run: `node main.ts`
+Run: `node main.ts` — no network, no dependencies, same output every run.
